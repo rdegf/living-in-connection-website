@@ -88,8 +88,8 @@ section.place{background:var(--sand);padding:96px 0}
 .tst .dot[aria-current=true] span{background:var(--forest)}
 /* gallery */
 #gallery{background:var(--forest);color:var(--cream);padding:96px 0}
-.masonry{column-width:260px;column-gap:16px}
-.masonry div{break-inside:avoid;margin:0 0 16px}
+.masonry{column-width:190px;column-gap:12px;max-width:1000px;margin:0 auto}
+.masonry div{break-inside:avoid;margin:0 0 12px}
 .masonry button{position:relative;display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:16px;overflow:hidden}
 .masonry img{display:block;width:100%;height:auto}
 .lb{position:fixed;inset:0;z-index:50;background:rgba(10,24,17,.94);display:flex;align-items:center;justify-content:center;padding:72px 88px}
